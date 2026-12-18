@@ -44,7 +44,7 @@ class DefaultReportsServiceTest {
         var builder = new SimpleMapReportBuilder();
         var rs = new DefaultReportsService(taskService, workerService);
 
-        // Here, we also get an exception because the generated mock workService returns an empty Optional
+        // The unstubbed worker repository returns an empty Optional
         assertThrows(NoSuchElementException.class, () -> rs.generateWorkerReport(builder, 1L));
 
     }
