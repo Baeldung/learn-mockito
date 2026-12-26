@@ -29,7 +29,7 @@ class DefaultCampaignServiceAnnotationTest {
     @Test
     void givenValidId_whenCloseCampaign_thenValidResult() {
 
-        System.out.println("running test: givenValidId_whenFindById_thenValidResult");
+        System.out.println("running test: givenValidId_whenCloseCampaign_thenValidResult");
         System.out.println("campaignService.hashCode() = " + campaignService.hashCode());
         System.out.println("campaignRepo.hashCode() = " + campaignRepo.hashCode());
 
