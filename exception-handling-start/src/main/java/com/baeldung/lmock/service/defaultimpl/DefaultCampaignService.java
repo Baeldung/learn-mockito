@@ -47,7 +47,7 @@ public class DefaultCampaignService implements CampaignService {
     @Override
     public Optional<Campaign> closeCampaign(Long id) {
         if (id == null) {
-            throw new IllegalArgumentException("Can't create Campaign with assigned 'id'");
+            throw new IllegalArgumentException("Can't close Campaign without an 'id'");
         }
         return campaignRepository.findById(id)
             .map(campaign -> {
